@@ -7,6 +7,7 @@ export const en = {
   headline: 'Shared bills.\nMade simple.',
   description: 'From dinner with friends to a group getaway, keep every shared bill in one place. Split costs by item, simplify repayments, and share the results. One person keeps track. Everyone knows what they owe.',
   iconAlt: 'SplitIn icon: two receipts in Rupiah',
+  heroPhotoAlt: 'A hand holding a phone showing SplitIn’s repayment summary, beside coffee and a receipt on a cafe table',
   overviewAlt: 'A collection of SplitIn screens showing shared groups, bills, and repayment balances in Rupiah',
   previewTitle: 'See SplitIn in action.',
   previewDescription: 'One group, many bills, a clear way to settle up. All in Rupiah, with recording and calculations available offline.',

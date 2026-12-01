@@ -48,7 +48,7 @@ src/
 - Theme values live in `src/styles/globals.css`. `brand` is the orange accent; `accent-ink` provides readable orange text on each surface.
 - All visitor-facing copy belongs in both locale files. Keep the same structure in each.
 - Store original design files outside `public`; only optimized browser assets should ship.
-- Supplied app screenshots live under `public/assets/screenshots`. The hero displays the light/dark app icon beside the introductory copy. Below it, `AppPreview` displays a wide overview montage followed by group creation, item splitting, and repayment screenshots. No one pager or fabricated app screens are included.
+- Supplied app screenshots live under `public/assets/screenshots`. The hero uses a generated photographic cafe scene with the supplied SplitIn screen as reference, over a page-wide orange gradient with light/dark variants. Its prompt and provenance are in `docs/hero-photo.md`. Below it, `AppPreview` displays the supplied overview montage and original group creation, item splitting, and repayment screenshots. The one pager is excluded from the website.
 
 ## Enable App Store download
 

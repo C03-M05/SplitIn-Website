@@ -6,7 +6,7 @@ export function Faq({ copy }: { copy: typeof en }) {
   return (
     <section id="faq" aria-labelledby="faq-title" className="scroll-mt-8 py-20">
       <Container className="max-w-3xl">
-        <h2 id="faq-title" className="mb-8 text-3xl font-bold tracking-tight sm:text-4xl">{copy.faqTitle}</h2>
+        <h2 id="faq-title" className="mb-8 text-3xl font-bold tracking-tight text-brand sm:text-4xl">{copy.faqTitle}</h2>
         <Accordion.Root type="single" collapsible>
           {copy.faqs.map((faq, index) => (
             <Accordion.Item key={index} value={`faq-${index}`} className="border-b border-line">

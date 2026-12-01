@@ -7,7 +7,7 @@ export function Header({ locale, setLocale, theme, setTheme, copy }: {
   locale: Locale; setLocale: (locale: Locale) => void; theme: Theme; setTheme: (theme: Theme) => void; copy: typeof en;
 }) {
   return (
-    <header className="border-b border-line">
+    <header className="border-b border-line bg-surface/60 backdrop-blur-xl">
       <Container className="flex flex-wrap items-center justify-between gap-4 py-5">
         <a href="#" aria-label="SplitIn" className="flex items-center gap-3 text-2xl font-bold tracking-tight">
           <img src={`/assets/brand/icon-${theme}.jpg`} alt="" width="44" height="44" className="rounded-xl" />SplitIn

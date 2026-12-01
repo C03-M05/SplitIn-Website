@@ -3,9 +3,9 @@ import type { en } from '../../content/locales/en';
 
 export function Features({ copy }: { copy: typeof en }) {
   return (
-    <section id="features" aria-labelledby="features-title" className="scroll-mt-8 bg-surface-secondary py-20">
+    <section id="features" aria-labelledby="features-title" className="feature-band scroll-mt-8 py-20">
       <Container>
-        <h2 id="features-title" className="max-w-xl text-3xl font-bold tracking-tight sm:text-4xl">{copy.featuresTitle}</h2>
+        <h2 id="features-title" className="max-w-xl text-3xl font-bold tracking-tight text-brand sm:text-4xl">{copy.featuresTitle}</h2>
         <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:gap-x-20">
           {copy.features.map(feature => (
             <article key={feature.title} className="border-t border-line pt-6">

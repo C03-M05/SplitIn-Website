@@ -9,6 +9,7 @@ export const id: typeof en = {
   headline: 'Tagihan bersama.\nJadi lebih mudah.',
   description: 'Dari makan bersama sampai liburan bareng, kumpulkan semua tagihan di satu tempat. Bagi biaya per item, sederhanakan pembayaran, lalu bagikan hasilnya. Satu orang mencatat. Semua tahu bagiannya.',
   iconAlt: 'Ikon SplitIn: dua struk dalam Rupiah',
+  heroPhotoAlt: 'Tangan memegang ponsel dengan ringkasan pembayaran SplitIn, di samping kopi dan struk di meja kafe',
   overviewAlt: 'Kumpulan tampilan SplitIn yang memperlihatkan grup, tagihan, dan saldo pembayaran dalam Rupiah',
   previewTitle: 'Lihat cara kerja SplitIn.',
   previewDescription: 'Satu grup, banyak tagihan, dan pembagian yang jelas. Semua dalam Rupiah, dengan pencatatan dan perhitungan yang bisa dilakukan offline.',

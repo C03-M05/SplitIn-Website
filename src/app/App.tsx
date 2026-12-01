@@ -16,7 +16,7 @@ export function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:rounded-xl focus:bg-surface focus:p-4">{copy.skip}</a>
       <Header {...preferences} copy={copy} />
       <main id="main">
-        <Hero copy={copy} theme={preferences.theme} />
+        <Hero copy={copy} />
         <AppPreview copy={copy} />
         <Features copy={copy} />
         <Faq copy={copy} />
