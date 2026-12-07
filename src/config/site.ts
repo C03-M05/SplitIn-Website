@@ -13,6 +13,7 @@ function isAppStoreUrl(value: string | undefined): value is string {
 
 export const site = {
   name: 'SplitIn',
+  supportEmail: 'sherinyonatan@gmail.com',
   appStoreUrl: isAppStoreUrl(appStoreUrl) ? appStoreUrl : null,
   currency: 'IDR',
 } as const;
