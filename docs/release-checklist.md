@@ -1,6 +1,5 @@
 # Before publication
 
-- Set `VITE_APP_STORE_URL` to the real SplitIn App Store product URL and rebuild.
 - Check the official English badge in both website languages and the final URL.
 - Verify that the supplied preview screenshots match the final released app. Replace them when the app UI changes. Use official Apple device artwork if adding device frames.
 - Confirm minimum supported iOS version, pricing, and release availability before adding those claims.

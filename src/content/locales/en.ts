@@ -39,7 +39,6 @@ export const en = {
     { title: 'Split what you actually share.', description: 'Choose who paid, enter the items, and select who shares each cost—even when different people pay different bills.', alt: 'Edit Bill screen with Axel as payer and separate participants selected for food and drinks' },
     { title: 'Know who pays whom.', description: 'See what each person needs to pay or collect. SplitIn simplifies debts to reduce transfers, then you can share a PDF or text checklist.', alt: 'Trip Bali summary with member selection, Pay to and Collect from balances, and a list of bills in Rupiah' },
   ],
-  badgeAlt: 'Download on the App Store',
   currencyNote: 'Made for iOS. All amounts in Indonesian Rupiah (IDR).',
   featuresTitle: 'Less counting. More hanging out.',
   features: [

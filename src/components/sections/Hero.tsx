@@ -1,4 +1,3 @@
-import { AppStoreBadge } from '../apple/AppStoreBadge';
 import { Container } from '../ui/Container';
 import type { en } from '../../content/locales/en';
 
@@ -10,7 +9,6 @@ export function Hero({ copy }: { copy: typeof en }) {
           <p className="mb-6 text-sm font-semibold text-accent-ink">{copy.eyebrow}</p>
           <h1 id="hero-title" className="whitespace-pre-line text-5xl font-bold leading-[1.04] tracking-[-0.055em] sm:text-7xl">{copy.headline}</h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-ink-muted">{copy.description}</p>
-          <div className="mt-8"><AppStoreBadge alt={copy.badgeAlt} /></div>
           <p className="mt-4 text-sm text-ink-muted">{copy.currencyNote}</p>
         </div>
         <div className="mx-auto w-full max-w-md overflow-hidden rounded-3xl border border-line shadow-2xl shadow-black/10">

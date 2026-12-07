@@ -41,7 +41,6 @@ export const id: typeof en = {
     { title: 'Bagi sesuai yang dinikmati.', description: 'Pilih pembayar, masukkan item, dan tentukan siapa yang ikut membayar setiap item, termasuk saat pembayar tiap tagihan berbeda.', alt: 'Layar Edit Bill dengan Axel sebagai pembayar dan pilihan peserta berbeda untuk makanan dan minuman' },
     { title: 'Tahu harus membayar siapa.', description: 'Lihat jumlah yang perlu dibayar atau ditagih setiap orang. SplitIn menyederhanakan utang agar transfer lebih sedikit, lalu hasilnya bisa dibagikan sebagai PDF atau checklist teks.', alt: 'Ringkasan Trip Bali dengan pilihan anggota, saldo Pay to dan Collect from, serta daftar tagihan dalam Rupiah' },
   ],
-  badgeAlt: 'Unduh di App Store',
   currencyNote: 'Untuk iOS. Semua nominal dalam Rupiah (IDR).',
   featuresTitle: 'Kurangi hitungan. Nikmati kebersamaan.',
   features: [
